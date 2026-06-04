@@ -13,6 +13,14 @@
     "maintainers"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ors-orth/oss-ready.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ors-orth/oss-ready/issues"
+  },
+  "homepage": "https://github.com/ors-orth/oss-ready#readme",
   "type": "module",
   "bin": {
     "oss-ready": "dist/cli.js"
@@ -37,6 +45,6 @@
     "tsup": "^8.3.5",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.0",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.8"
   }
 }
