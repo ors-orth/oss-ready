@@ -1,0 +1,14 @@
+{
+  "name": "fixture-node-cli",
+  "version": "0.2.0",
+  "description": "A small CLI fixture used by oss-ready tests.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "fixture-cli": "./bin/run.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsup"
+  }
+}

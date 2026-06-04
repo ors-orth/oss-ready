@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="oss-ready social preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="hsl(61, 60%, 18%)"/>
+      <stop offset="1" stop-color="hsl(106, 55%, 30%)"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1120" cy="96" r="220" fill="hsl(106, 70%, 55%)" opacity="0.18"/>
+  <circle cx="1216" cy="520" r="160" fill="hsl(61, 70%, 60%)" opacity="0.14"/>
+  <circle cx="96" cy="576" r="120" fill="hsl(106, 70%, 65%)" opacity="0.12"/>
+  <rect x="100" y="168" width="198" height="48" rx="24" fill="hsl(106, 65%, 50%)" opacity="0.9"/>
+  <text x="199" y="193" text-anchor="middle" dominant-baseline="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="600" fill="#ffffff">typescript</text>
+  <text x="100" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="80" font-weight="800" fill="#ffffff">oss-ready</text>
+  <text x="100" y="404" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" fill="#ffffff" opacity="0.85">Audit and polish your repo for open source</text>
+  <rect x="100" y="452" width="96" height="6" rx="3" fill="hsl(106, 80%, 60%)"/>
+</svg>

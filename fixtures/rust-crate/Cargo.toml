@@ -1,0 +1,7 @@
+[package]
+name = "fixture-rust-crate"
+version = "0.1.0"
+edition = "2021"
+description = "A small Rust crate fixture used by oss-ready tests."
+license = "MIT"
+repository = "https://example.com/fixture-rust-crate"

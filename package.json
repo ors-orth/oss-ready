@@ -1,0 +1,42 @@
+{
+  "name": "oss-ready",
+  "version": "0.1.0",
+  "description": "A CLI that audits and polishes existing repositories for open-source readiness.",
+  "keywords": [
+    "cli",
+    "open-source",
+    "audit",
+    "readme",
+    "github-actions",
+    "dependabot",
+    "community-health",
+    "maintainers"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "oss-ready": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "lint": "eslint src tests && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "eslint": "^9.17.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0",
+    "vitest": "^3.0.0"
+  }
+}

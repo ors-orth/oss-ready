@@ -1,0 +1,6 @@
+{
+  "name": "fixture-existing",
+  "version": "1.0.0",
+  "description": "A fixture whose files must never be overwritten by default.",
+  "license": "MIT"
+}

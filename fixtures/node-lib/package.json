@@ -1,0 +1,24 @@
+{
+  "name": "fixture-node-lib",
+  "version": "1.0.0",
+  "description": "A tiny utility library fixture used by oss-ready tests.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "keywords": ["fixture", "utility"],
+  "repository": {
+    "type": "git",
+    "url": "https://example.com/fixture-node-lib.git"
+  },
+  "bugs": "https://example.com/fixture-node-lib/issues",
+  "homepage": "https://example.com/fixture-node-lib",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
