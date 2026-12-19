@@ -314,6 +314,7 @@ describe('generateCiWorkflow', () => {
     const ci = generateCiWorkflow(detectProject(fixturePath('node-lib')));
     expect(ci).toContain('permissions:\n  contents: read');
     expect(ci).toContain('persist-credentials: false');
+    expect(ci).toContain('node-version: ^22.24.0');
     expect(ci).toContain('cache: npm');
     expect(ci).toContain('run: npm ci');
     expect(ci).toContain('run: npm test');

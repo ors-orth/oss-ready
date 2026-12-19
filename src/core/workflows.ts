@@ -202,24 +202,25 @@ function runStep(name: string, command: string): string {
 
 function nodeSteps(info: ProjectInfo): string[] {
   const pm = info.packageManager ?? 'npm';
+  const nodeVersion = '  node-version: ^22.24.0';
   const steps: string[] = [];
 
   if (pm === 'pnpm') {
     steps.push(step(['uses: pnpm/action-setup@v4']));
-    steps.push(step(['uses: actions/setup-node@v4', 'with:', '  node-version: 20', '  cache: pnpm']));
+    steps.push(step(['uses: actions/setup-node@v4', 'with:', nodeVersion, '  cache: pnpm']));
     steps.push(runStep('Install dependencies', 'pnpm install --frozen-lockfile'));
   } else if (pm === 'yarn') {
-    steps.push(step(['uses: actions/setup-node@v4', 'with:', '  node-version: 20', '  cache: yarn']));
+    steps.push(step(['uses: actions/setup-node@v4', 'with:', nodeVersion, '  cache: yarn']));
     steps.push(runStep('Install dependencies', 'yarn install --frozen-lockfile'));
   } else if (pm === 'bun') {
     steps.push(step(['uses: oven-sh/setup-bun@v2']));
     steps.push(runStep('Install dependencies', 'bun install'));
   } else if (info.manifests.packageLockJson) {
     // `npm ci` and setup-node's npm cache both require a lockfile.
-    steps.push(step(['uses: actions/setup-node@v4', 'with:', '  node-version: 20', '  cache: npm']));
+    steps.push(step(['uses: actions/setup-node@v4', 'with:', nodeVersion, '  cache: npm']));
     steps.push(runStep('Install dependencies', 'npm ci'));
   } else {
-    steps.push(step(['uses: actions/setup-node@v4', 'with:', '  node-version: 20']));
+    steps.push(step(['uses: actions/setup-node@v4', 'with:', nodeVersion]));
     steps.push(runStep('Install dependencies', 'npm install'));
   }
 
